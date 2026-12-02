@@ -15,8 +15,7 @@ spec:
       labels:
         app: transactions
     spec:
-      imagePullSecrets:
-        - name: ghcr-creds
+      
       containers:
         - name: transactions
           image: ghcr.io/gurk121/module_6_part3-transactions:latest

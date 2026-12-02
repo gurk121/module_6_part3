@@ -15,8 +15,7 @@ spec:
       labels:
         app: backend
     spec:
-      imagePullSecrets:
-        - name: ghcr-creds
+     
       containers:
         - name: backend
           image: ghcr.io/gurk121/module_6_part3-backend:latest

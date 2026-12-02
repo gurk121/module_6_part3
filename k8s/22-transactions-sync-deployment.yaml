@@ -14,8 +14,7 @@ spec:
       labels:
         app: transactions-sync
     spec:
-      imagePullSecrets:
-        - name: ghcr-creds
+      
       containers:
         - name: syncer
           image: ghcr.io/gurk121/module_6_part3-syncer:latest

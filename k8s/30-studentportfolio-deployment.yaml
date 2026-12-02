@@ -15,8 +15,7 @@ spec:
       labels:
         app: studentportfolio
     spec:
-      imagePullSecrets:
-        - name: ghcr-creds
+      
       containers:
         - name: studentportfolio
           image: ghcr.io/gurk121/module_6_part3-studentportfolio:latest
